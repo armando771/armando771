@@ -2,8 +2,7 @@
 ## FullStack Developer
 
 - ⚛ React & Node Developer
-- 💻 FullStack Developer at Spro it Solutions [React.js & React Native & Node.js]
-- 📚 Currently studying nextJS
+- 💻 Mid Level FullStack Developer at BestBarbers [React.js & React Native & Node.js]
 ##
 
  <div align="center" display="block">
