@@ -3,7 +3,6 @@
 
 - ⚛ React & Node Developer
 - 💻 Mid Level FullStack Developer at BestBarbers [React.js & React Native & Node.js]
-##
 
  <div align="center" display="block">
   <a href="https://github.com/armando771">
