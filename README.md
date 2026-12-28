@@ -1,7 +1,7 @@
 ## Olá! Me chamo Armando.
 ## FullStack Developer
 
-- ⚛ React & Node Developer
+- ⚛ AI Developer
 - 💻 Mid Level FullStack Developer at BestBarbers [React.js & React Native & Node.js]
 
  <div align="center" display="block">
